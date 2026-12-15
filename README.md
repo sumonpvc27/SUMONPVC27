@@ -1,16 +1,13 @@
-## Hi there 👋
+# My AI Arena — Starter
 
-<!--
-**sumonpvc27/SUMONPVC27** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+This is a beginner-friendly static website interface.
 
-Here are some ideas to get you started:
+## Upload to GitHub
+1. Open your `my-ai-arena` repository.
+2. Click **Add file** → **Upload files**.
+3. Extract the ZIP on your computer.
+4. Upload `index.html` and `README.md`.
+5. Click **Commit changes**.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Important
+This is a front-end demo. Real AI chat, image generation, model comparison and enhancement are not connected yet. We will add them through a secure backend. Never put private API keys in public HTML or GitHub files.
